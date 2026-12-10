@@ -1,20 +1,22 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Can%20My%20PC%20Run%20GTA%206%3F&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Free%20Unofficial%20GTA%206%20PC%20Spec%20Checker&descAlignY=55&descSize=16" width="100%"/>
+
 # 🎮 Can My PC Run GTA 6?
 
 ### The unofficial, community-powered GTA 6 PC requirements checker
 
-[![Status](https://img.shields.io/badge/status-live-brightgreen?style=for-the-badge)](.)
-[![Updated](https://img.shields.io/badge/updated-December%202026-blue?style=for-the-badge)](.)
-[![Free](https://img.shields.io/badge/price-100%25%20free-success?style=for-the-badge)](.)
-[![No Ads](https://img.shields.io/badge/ads-none-red?style=for-the-badge)](.)
-[![Unofficial](https://img.shields.io/badge/official%20specs-not%20yet-orange?style=for-the-badge)](.)
+[![Live Site](https://img.shields.io/badge/🌐_Live_Site-canmypcrungta6.lol-ff6b35?style=for-the-badge)](https://canmypcrungta6.lol/)
+[![Status](https://img.shields.io/badge/status-live-brightgreen?style=for-the-badge)](https://canmypcrungta6.lol/)
+[![Free](https://img.shields.io/badge/price-100%25_free-success?style=for-the-badge)](https://canmypcrungta6.lol/)
+[![No Ads](https://img.shields.io/badge/ads-none-red?style=for-the-badge)](https://canmypcrungta6.lol/)
+[![Updated](https://img.shields.io/badge/updated-December_2026-blue?style=for-the-badge)](https://canmypcrungta6.lol/)
 
 **Rockstar hasn't released official GTA 6 PC requirements — so we built the next best thing.**
 
 Community estimates + console hardware data + Rockstar's past PC ports = a realistic answer.
 
-[🚀 Check My PC](#-quick-estimate-will-your-pc-run-gta-6) · [📊 See Specs](#-predicted-gta-6-pc-specs-unofficial) · [❓ FAQ](#-frequently-asked-questions) · [☕ Support](#-support-the-project)
+[🚀 Check My PC](https://canmypcrungta6.lol/) · [📊 See Specs](#-predicted-gta-6-pc-specs-unofficial) · [❓ FAQ](#-frequently-asked-questions) · [☕ Support](#-support-the-project)
 
 </div>
 
@@ -22,7 +24,9 @@ Community estimates + console hardware data + Rockstar's past PC ports = a reali
 
 <div align="center">
 
-![GTA 6 PC Checker Hero](https://placehold.co/1200x500/1a1a2e/ff6b35?text=Can+My+PC+Run+GTA+6%3F&font=montserrat)
+![GTA 6 PC Checker Hero](https://placehold.co/1200x500/0a0e17/ff6b35?text=Can+My+PC+Run+GTA+6%3F&font=montserrat)
+
+<sub>📸 *Replace with a real screenshot of the homepage hero*</sub>
 
 </div>
 
@@ -32,10 +36,10 @@ Community estimates + console hardware data + Rockstar's past PC ports = a reali
 
 > **There is no PC version of GTA 6 yet.**
 
-- 🎮 The game launched on **PlayStation 5** and **Xbox Series X|S** on **November 19, 2026**.
-- 💻 A PC version has **not been officially announced**.
-- 📋 Rockstar has published **no official system requirements**.
-- 📅 A **Q1 2027 PC release** has been reported but **not confirmed**.
+- 🎮 The game launched on **PlayStation 5** and **Xbox Series X|S** on **November 19, 2026**
+- 💻 A PC version has **not been officially announced**
+- 📋 Rockstar has published **no official system requirements**
+- 📅 A **Q1 2027 PC release** has been reported but **not confirmed**
 
 **Every spec list below is an estimate** — use it as a planning guide, not gospel.
 
@@ -54,7 +58,9 @@ Pick your hardware below, or let us auto-detect it.
 
 <div align="center">
 
-![Hardware Selector UI](https://placehold.co/900x400/16213e/e94560?text=Hardware+Selector+%2B+Auto-Detect&font=montserrat)
+![Hardware Selector UI](https://placehold.co/900x400/111827/e94560?text=Hardware+Selector+%2B+Auto-Detect&font=montserrat)
+
+<sub>📸 *Replace with a real screenshot of the GPU/CPU/RAM selector*</sub>
 
 </div>
 
@@ -73,6 +79,8 @@ Get a **personalized, conversational analysis** of your PC build for GTA 6 — p
 <div align="center">
 
 ![AI Advisor](https://placehold.co/900x300/0f3460/ffffff?text=AI+Performance+Advisor&font=montserrat)
+
+<sub>📸 *Replace with a real screenshot of the AI verdict panel*</sub>
 
 </div>
 
@@ -126,6 +134,8 @@ Upgrade your rig with a free RTX 3050 6GB — our thank-you to the GTA 6 communi
 <div align="center">
 
 ![Giveaway Banner](https://placehold.co/1000x300/1a1a2e/ffd700?text=WIN+an+RTX+3050+6GB&font=montserrat)
+
+<sub>📸 *Replace with a real screenshot of the giveaway section*</sub>
 
 </div>
 
@@ -199,7 +209,7 @@ For minimum and 1080p settings, 16 GB is the estimated floor. 1440p and 4K estim
 
 We'll update this page the moment Rockstar publishes official GTA 6 PC requirements.
 
-**⭐ Star this repo** and **bookmark the site** — check back anytime.
+**⭐ Star this repo** and **bookmark [canmypcrungta6.lol](https://canmypcrungta6.lol/)** — check back anytime.
 
 ---
 
@@ -219,7 +229,7 @@ Either way, **the checker stays free. That's a promise.**
 
 <div align="center">
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](.)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://canmypcrungta6.lol/)
 
 </div>
 
@@ -249,6 +259,6 @@ This page is an **independent, unofficial resource**. It is **not affiliated wit
 
 *Last updated: December 2026*
 
-[⬆ Back to Top](#-can-my-pc-run-gta-6)
+[🌐 Visit canmypcrungta6.lol](https://canmypcrungta6.lol/) · [⬆ Back to Top](#-can-my-pc-run-gta-6)
 
 </div>

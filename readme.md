@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Can%20My%20PC%20Run%20GTA%206%3F&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Free%20Unofficial%20GTA%206%20PC%20Spec%20Checker&descAlignY=55&descSize=16" width="100%"/>
 
 # 🎮 Can My PC Run GTA 6?
@@ -31,6 +30,7 @@ Community estimates + console hardware data + Rockstar's past PC ports = a reali
 </div>
 
 ---
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge)
 
 ## ⏳ The Honest Answer Right Now
 
@@ -260,5 +260,8 @@ This page is an **independent, unofficial resource**. It is **not affiliated wit
 *Last updated: December 2026*
 
 [🌐 Visit canmypcrungta6.lol](https://canmypcrungta6.lol/) · [⬆ Back to Top](#-can-my-pc-run-gta-6)
+
+
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge)
 
 </div>
